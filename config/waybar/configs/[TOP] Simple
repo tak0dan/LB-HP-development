@@ -22,7 +22,8 @@
 	],
     
 "modules-center": [
-	"clock#2"
+	"clock#2",
+	"custom/swaync",
 	],
     
 "modules-right": [
