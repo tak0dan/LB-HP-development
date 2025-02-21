@@ -1,5 +1,5 @@
 /* ---- 💫 https://github.com/JaKooLit 💫 ---- */
-/* Main Config (compact) */
+/* KooL Hyprland Edit Rofi Config */
 
 @import "~/.config/rofi/config.rasi"  
 
@@ -27,6 +27,7 @@ listview {
   columns: 2;
   lines: 6;
   fixed-height: false;
+  scrollbar: true;
 }
 
 /* ---- Entry input ---- */
