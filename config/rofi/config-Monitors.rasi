@@ -1,0 +1,41 @@
+/* ---- 💫 https://github.com/JaKooLit 💫 ---- */
+/* Monitor Profiles Menu */
+
+@import "~/.config/rofi/config.rasi" 
+
+/* ---- Mainbox ---- */
+mainbox {
+  children:
+    [ "inputbar", "message", "listview"];
+}
+
+/* ---- Window ---- */
+window {
+  width: 45%;
+  height: inherit;
+}
+
+/* ---- Entry ---- */ 
+entry {
+  width: 43%;
+  placeholder: " 💻 Search / Choose which Monitor Profiles to load";
+}
+
+/* ---- Listview ---- */
+listview {
+  columns: 1;
+  lines: 5;
+  fixed-height: false;
+  margin: 10px;
+  scrollbar: true;
+}
+
+/* ---- Elements ---- */
+element-icon {
+  size: 0%;
+}
+element-text {
+  horizontal-align: 0.0;
+  vertical-align: 0.0;
+  margin: 5px 30px 5px 30px;
+}
